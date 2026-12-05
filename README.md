@@ -417,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/ezi0op/LeetCode_Module/tree/master/3498-reverse-degree-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ezi0op/LeetCode_Module/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3557-find-maximum-number-of-non-intersecting-substrings](https://github.com/ezi0op/LeetCode_Module/tree/master/3557-find-maximum-number-of-non-intersecting-substrings) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ezi0op/LeetCode_Module/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3606-coupon-code-validator](https://github.com/ezi0op/LeetCode_Module/tree/master/3606-coupon-code-validator) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ezi0op/LeetCode_Module/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ezi0op/LeetCode_Module/tree/master/3863-minimum-operations-to-sort-a-string) |
@@ -452,6 +453,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3174-clear-digits](https://github.com/ezi0op/LeetCode_Module/tree/master/3174-clear-digits) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/ezi0op/LeetCode_Module/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
 | [3523-make-array-non-decreasing](https://github.com/ezi0op/LeetCode_Module/tree/master/3523-make-array-non-decreasing) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ezi0op/LeetCode_Module/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Two Pointers
 |  |
 | ------- |
@@ -904,6 +906,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3174-clear-digits](https://github.com/ezi0op/LeetCode_Module/tree/master/3174-clear-digits) |
 | [3360-stone-removal-game](https://github.com/ezi0op/LeetCode_Module/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/ezi0op/LeetCode_Module/tree/master/3498-reverse-degree-of-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ezi0op/LeetCode_Module/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [4020-elevator-requests-i](https://github.com/ezi0op/LeetCode_Module/tree/master/4020-elevator-requests-i) |
 ## Trie
 |  |
