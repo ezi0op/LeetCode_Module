@@ -417,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ezi0op/LeetCode_Module/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2000-reverse-prefix-of-word](https://github.com/ezi0op/LeetCode_Module/tree/master/2000-reverse-prefix-of-word) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/ezi0op/LeetCode_Module/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ezi0op/LeetCode_Module/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2062-count-vowel-substrings-of-a-string](https://github.com/ezi0op/LeetCode_Module/tree/master/2062-count-vowel-substrings-of-a-string) |
 | [2085-count-common-words-with-one-occurrence](https://github.com/ezi0op/LeetCode_Module/tree/master/2085-count-common-words-with-one-occurrence) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ezi0op/LeetCode_Module/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -853,6 +854,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ezi0op/LeetCode_Module/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1668-maximum-repeating-substring](https://github.com/ezi0op/LeetCode_Module/tree/master/1668-maximum-repeating-substring) |
 | [1871-jump-game-vii](https://github.com/ezi0op/LeetCode_Module/tree/master/1871-jump-game-vii) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/ezi0op/LeetCode_Module/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ezi0op/LeetCode_Module/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ezi0op/LeetCode_Module/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ezi0op/LeetCode_Module/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
